@@ -1,2 +1,4 @@
 Inicio da aula de git
 Continuação da aula Git
+jaja iremos embora
+alteração feita no repositório remoto
